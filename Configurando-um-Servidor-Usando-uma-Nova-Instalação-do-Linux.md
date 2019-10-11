@@ -1,6 +1,4 @@
-# Configurando um Servidor Partindo de uma Nova Instalação do Linux
-
-Uma palavra de advertência sobre a execução do seu próprio servidor
+# Uma palavra de advertência sobre a execução do seu próprio servidor
 
 No final de 2018, o Wiimmfi passou recentemente por algumas mudanças devido às notícias de que hackers podem executar código e modificar clientes diretamente. Você pode ler sobre isso aqui
 
