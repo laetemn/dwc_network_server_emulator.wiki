@@ -19,6 +19,7 @@ O fork do CoWFC executa um código um pouco mais antigo que o repositório centr
 O que diferencia esse fork dos outros é que existe uma interface de administração real com um modelo HTML5, além de um site real. Não haverá instruções de instalação manual aqui. No entanto, você pode criar sua instância executando os seguintes comandos:
 
 `sudo su`
+
 `mkdir /var/www`
 
 `cd /var/www`
@@ -46,7 +47,3 @@ Quando o servidor voltar, execute o seguinte comando:
 `sudo chmod -R 775 /var/www/dwc_network_server_emulator`
 
 Se não retornar nenhuma saída, você está pronto!
-
-
-
-
