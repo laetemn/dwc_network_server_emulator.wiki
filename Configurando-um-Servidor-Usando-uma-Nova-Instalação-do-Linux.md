@@ -19,11 +19,11 @@ O fork do CoWFC executa um código um pouco mais antigo que o repositório centr
 O que diferencia esse fork dos outros é que existe uma interface de administração real com um modelo HTML5, além de um site real. Não haverá instruções de instalação manual aqui. No entanto, você pode criar sua instância executando os seguintes comandos:
 
 `sudo su
-`mkdir /var/www
-`cd /var/www
-`wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh
-`chmod +x cowfc.sh
-`bash ./cowfc.sh
+mkdir /var/www
+cd /var/www
+wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh
+chmod +x cowfc.sh
+bash ./cowfc.sh`
 
 **O script deve ser executado como root**. Se, por qualquer motivo, você esquecer de fazer isso, existem salvaguardas para garantir que o script seja executado como root, não importa o quê.
 
