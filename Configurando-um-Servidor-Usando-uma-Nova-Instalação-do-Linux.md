@@ -32,6 +32,7 @@ O que diferencia esse fork dos outros é que existe uma interface de administra�
 Você notará que o servidor é reiniciado logo após isso. Aguarde o servidor voltar e, em seguida, execute os seguintes comandos:
 
 `cd /var/www`
+
 `sudo bash ./cowfc.sh`
 
 A instalação continuará. Siga todas as instruções. Seu servidor será reiniciado novamente depois disso.
