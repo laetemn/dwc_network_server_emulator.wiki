@@ -20,9 +20,13 @@ O que diferencia esse fork dos outros é que existe uma interface de administra�
 
 `sudo su`
 `mkdir /var/www`
+
 `cd /var/www`
+
 `wget https://raw.githubusercontent.com/kyle95wm/cowfc_installer/master/cowfc.sh`
+
 `chmod +x cowfc.sh`
+
 `bash ./cowfc.sh`
 
 **O script deve ser executado como root**. Se, por qualquer motivo, você esquecer de fazer isso, existem salvaguardas para garantir que o script seja executado como root, não importa o quê.
